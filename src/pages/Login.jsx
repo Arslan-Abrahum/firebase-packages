@@ -83,11 +83,11 @@ const Login = () => {
       <div className="bg-white p-8 rounded-lg shadow-xl w-full max-w-md">
         <div className="mb-6">
           <h2 className="text-3xl font-bold text-center text-gray-800">
-            {isSignUp ? 'Create Admin Account' : 'Admin Login'}
+            {isSignUp ? 'Create Account' : 'Login'}
           </h2>
           {!adminExists && (
             <p className="text-center text-sm text-gray-600 mt-2">
-              No admin account exists yet. Create one to get started.
+              No account exists yet. Create one to get started.
             </p>
           )}
         </div>
@@ -155,7 +155,7 @@ const Login = () => {
                 Processing...
               </span>
             ) : (
-              isSignUp ? 'Create Admin Account' : 'Login'
+              isSignUp ? 'Create Account' : 'Login'
             )}
           </button>
         </form>
@@ -170,7 +170,7 @@ const Login = () => {
                 onClick={() => setIsSignUp(!isSignUp)}
                 disabled={loading}
               >
-                {isSignUp ? 'Login instead' : 'Contact support'}
+                {isSignUp ? 'Login instead' : 'Signup'}
               </button>
             </p>
           </div>
